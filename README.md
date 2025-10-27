@@ -1,1 +1,1 @@
-# Random Generator
+# Random Generator Tool
